@@ -1,0 +1,56 @@
+=== TRANSACTION ===
+Date/Time: 2026-03-10 22:53:28
+Order Total: $5.99
+Cash Paid: $8.00
+Change: $$2.01
+
+==================
+
+=== TRANSACTION ===
+Date/Time: 2026-03-10 22:54:06
+Order Total: $5.99
+Cash Paid: $8.00
+Change: $$2.01
+
+==================
+
+=== TRANSACTION ===
+Date/Time: 2026-03-10 22:54:38
+Order Total: $5.99
+Cash Paid: $8.00
+Change: $$2.01
+
+==================
+
+=== TRANSACTION ===
+Date/Time: 2026-03-14 18:00:28
+Order Total: $21.97
+Cash Paid: $30.00
+Change: $$8.03
+
+==================
+
+=== TRANSACTION ===
+Date/Time: 2026-03-14 19:47:07
+Order Total: $17.97
+Cash Paid: $20.00
+Change: $$2.03
+Time: 2026-03-14 19:47:07
+==================
+
+=== TRANSACTION ===
+Date/Time: 2026-03-14 20:07:50
+Order Total: M4.99
+Cash Paid: M5.00
+Change: M0.01
+Time: 2026-03-14 20:07:50
+==================
+
+=== TRANSACTION ===
+Date/Time: 2026-03-15 19:27:57
+Order Total: M40.00
+Cash Paid: M200.00
+Change: M160.00
+Time: 2026-03-15 19:27:57
+==================
+
